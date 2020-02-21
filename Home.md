@@ -1,6 +1,6 @@
 ## Progress status
 
-| resource                 | provider | SDK |
+| API                      | Provider | SDK |
 |--------------------------|----------|-----|
 | Accounts                 | ✅        | ✅   |
 | ActionTemplates          | ❌        | ✅   |
