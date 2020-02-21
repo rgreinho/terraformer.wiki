@@ -1,4 +1,4 @@
-## Progress status
+## Status
 
 | API                      | Provider | SDK |
 |--------------------------|----------|-----|
@@ -81,4 +81,4 @@
 |-----|----------|-----|
 |  72 |       14 |  20 |
 
-_Generated on Friday, 21 February 2020 05:03PM -0600_
+_Generated on Friday, 21 February 2020 05:13PM -0600_
